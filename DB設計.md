@@ -1,6 +1,6 @@
 ## must
 
-###　participant
+### participant
 |          column|    datatype|          default|PK|NN|UQ|FK|AI|UN|
 |----------------|------------|-----------------|--|--|--|--|--|--|
 |              id|         int|                 | o| o|  |  | o| o|
