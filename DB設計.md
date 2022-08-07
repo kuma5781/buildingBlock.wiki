@@ -22,7 +22,7 @@
 |----------------|------------|-----------------|--|--|--|---------|--|--|
 |              id|         int|                 | o| o|  |         | o| o|
 |         user_id|         int|                 | 　　| o|  | user.id |  | o|
-|          result|      double|                 |  | o|  |    　　　　   |  |  |
+|          result|      double|                 |  | o|  |    　　　　   |  | o|
 |     writer_name| varchar(64)|                 |  | o|  |         |  |  |
 |      updated_at|   timestamp|current_timestamp|  | o|  |    　　    |  |  |
 |      created_at|   timestamp|current_timestamp|  | o|  |  　　      |  |  |
