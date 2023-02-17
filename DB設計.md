@@ -4,8 +4,8 @@
 |          column|    datatype|          default|PK|NN|UQ|            FK|AI|UN|
 |----------------|------------|-----------------|--|--|--|--------------|--|--|
 |              id|         int|                 | o| o|  |              | o| o|
-|            name| varchar(64)|                 |  | o|  |              |  |  |
 |       school_id|         int|                 |  | o|  |     school.id|  |  |
+|            name| varchar(64)|                 |  | o|  |              |  |  |
 |      updated_at|   timestamp|current_timestamp|  | o|  |              |  |  |
 |      created_at|   timestamp|current_timestamp|  | o|  |              |  |  |
 
