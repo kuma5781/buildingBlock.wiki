@@ -30,8 +30,8 @@
 |--------------------|------------|-----------------|--|--|--|---------------------|--|--|
 |                  id|         int|                 | o| o|  |                     | o| o|
 |             user_id|         int|                 | 　　| o|  |             user.id |  | o|
-|               point|      double|                 |  | o|  |    　　　　               |  | o|
 | responsible_user_id|         int|                 | 　　| o|  | responsible_user.id |  | o|
+|               point|      double|                 |  | o|  |    　　　　               |  | o|
 |          updated_at|   timestamp|current_timestamp|  | o|  |    　　                |  |  |
 |          created_at|   timestamp|current_timestamp|  | o|  |  　　                  |  |  |
 
