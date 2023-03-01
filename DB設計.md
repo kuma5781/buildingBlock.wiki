@@ -4,7 +4,7 @@
 |          column|    datatype|          default|PK|NN|UQ|            FK|AI|UN|
 |----------------|------------|-----------------|--|--|--|--------------|--|--|
 |              id|         int|                 | o| o|  |              | o| o|
-|       school_id|         int|                 |  | o|  |     school.id|  |  |
+|       school_id|         int|                 |  | o|  |     school_id|  |  |
 |       user_name| varchar(64)|                 |  | o|  |              |  |  |
 |      updated_at|   timestamp|current_timestamp|  | o|  |              |  |  |
 |      created_at|   timestamp|current_timestamp|  | o|  |              |  |  |
@@ -29,8 +29,8 @@
 |              column|    datatype|          default|PK|NN|UQ|                   FK|AI|UN|
 |--------------------|------------|-----------------|--|--|--|---------------------|--|--|
 |                  id|         int|                 | o| o|  |                     | o| o|
-|             user_id|         int|                 | 　　| o|  |             user.id |  | o|
-| responsible_user_id|         int|                 | 　　| o|  | responsible_user.id |  | o|
+|             user_id|         int|                 | 　　| o|  |             user_id |  | o|
+| responsible_user_id|         int|                 | 　　| o|  | responsible_user_id |  | o|
 |               point|      double|                 |  | o|  |    　　　　               |  | o|
 |          updated_at|   timestamp|current_timestamp|  | o|  |    　　                |  |  |
 |          created_at|   timestamp|current_timestamp|  | o|  |  　　                  |  |  |
